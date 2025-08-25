@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "H7/x4lj+qbB9SUGjUrRxsH9KvFH3sz4fTfq68B44UN+GuXUSs1uaC298lLab7czi08xbxD08JCYcmGnqG8A05g==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\AleZu\\Desktop\\Reti Neurali\\Reti Neurali\\Reti Neurali.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\AleZu\\.nuget\\packages\\microsoft.win32.systemevents\\9.0.7\\microsoft.win32.systemevents.9.0.7.nupkg.sha512",
+    "C:\\Users\\AleZu\\.nuget\\packages\\system.drawing.common\\9.0.7\\system.drawing.common.9.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

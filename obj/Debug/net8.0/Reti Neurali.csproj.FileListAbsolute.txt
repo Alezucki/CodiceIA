@@ -1,0 +1,21 @@
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.AssemblyInfoInputs.cache
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.AssemblyInfo.cs
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.csproj.CoreCompileInputs.cache
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.sourcelink.json
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\bin\Debug\net8.0\Reti Neurali.exe
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\bin\Debug\net8.0\Reti Neurali.deps.json
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\bin\Debug\net8.0\Reti Neurali.runtimeconfig.json
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\bin\Debug\net8.0\Reti Neurali.dll
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\bin\Debug\net8.0\Reti Neurali.pdb
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.dll
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\refint\Reti Neurali.dll
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.pdb
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.genruntimeconfig.cache
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\ref\Reti Neurali.dll
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\bin\Debug\net8.0\System.Private.Windows.Core.dll
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.csproj.AssemblyReference.cache
+C:\Users\AleZu\Desktop\Reti Neurali\Reti Neurali\obj\Debug\net8.0\Reti Neurali.csproj.CopyComplete
